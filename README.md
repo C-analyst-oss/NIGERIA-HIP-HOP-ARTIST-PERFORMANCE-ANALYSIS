@@ -42,6 +42,8 @@ The major objectives of this analysis are to:
 
 The dashboard contains key performance indicators (KPIs) and visualizations that provide an overview of the music industry data.
 
+<img width="1336" height="746" alt="Screenshot 2026-11-27 024916" src="https://github.com/user-attachments/assets/99f1ad51-e75f-42db-bf03-58b3fc90f515" />
+
 ### 1. Key Performance Indicators (KPIs)
 
 The dashboard displays five major performance indicators:
